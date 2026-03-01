@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TestingApp.Domain/TestingApp.Domain.csproj" />
+  <Project Path="TestingApp.Tests/TestingApp.Tests.csproj" />
+  <Project Path="TestingSystem.Core/TestingSystem.Core.csproj" />
+  <Project Path="TestingSystem.Runner/TestingSystem.Runner.csproj" />
+</Solution>
